@@ -1,0 +1,1 @@
+systematic way to track and control changes in the software. It enables developers to collaborate effectively, ensures that we can revert to previous versions if errors occur, and maintains the integrity of the project throughout its lifecycle
